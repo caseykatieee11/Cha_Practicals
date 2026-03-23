@@ -1,0 +1,38 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+	
+<meta charset="UTF-8">
+	<title> Pizza By The Slice </title>
+
+<body>
+
+<fieldset>
+	<legend>Customer Information</legend>
+	<label for="fullname">Full Name:</label><br>
+	<input type="text" id="fullname name="fullname" value" "><br></br>
+	<label for="address">Address:</label><br>
+	<input type="text" id="Enter delivery address"Address" value" "><br></br>
+<label for="Contact Number">Contact Number:</label><br>
+	<input type="text" id="Contact Number="09XXXXXXXXX" value" "><br></br>
+
+
+
+<Pizza Size>
+  <input type="radio" id="small" name="small_pizza" value="small">
+  <label for="Small">Small</label><br>
+  <input type="radio" id="medium" name="medium_pizza" value="medium">
+  <label for="Medium">Medium</label><br>
+  <input type="radio" id="large" name="large_pizza" value="Large">
+  <label for="Large">Large</label>
+</form>
+
+<select toppings>
+
+	<input type="checkbox" id="topping1" value="Pepperoni">
+	<label for="topping1"
+
+
+
+</body>
+</html>
